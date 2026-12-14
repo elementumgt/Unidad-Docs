@@ -1,6 +1,6 @@
 // Generated from bot-unidad command builders. Run npm run docs:sync to update.
 export const commandCatalogSnapshot = {
-  "sourceCommit": "ca5dfee1a1b8c8488339e73fdd1ca0f272449a6d",
+  "sourceCommit": "8aee960afe44a6a4edea41870ce56a625fc71dfd",
   "referenceCommit": "125b0311bdd0ba7e95a12804e31f6ba626e6f407",
   "categories": [
     {
@@ -3591,8 +3591,8 @@ export const commandCatalogSnapshot = {
     },
     {
       "name": "ia",
-      "description": "Asistente, fuentes, resúmenes y propuestas de Unidad con Google Cloud.",
-      "descriptionEn": "Unit assistant, sources, summaries and proposals powered by Google Cloud.",
+      "description": "Asistente, fuentes, resúmenes y propuestas de Unidad con Google AI Studio.",
+      "descriptionEn": "Unit assistant, sources, summaries and proposals powered by Google AI Studio.",
       "usages": [
         {
           "path": [
@@ -3616,8 +3616,8 @@ export const commandCatalogSnapshot = {
           "path": [
             "estado"
           ],
-          "description": "Consulta configuración, canales y presupuesto mensual de IA.",
-          "descriptionEn": "View AI configuration, channels and monthly budget.",
+          "description": "Consulta configuración, proveedor y cuota de IA.",
+          "descriptionEn": "View AI configuration, provider and quota.",
           "parameters": []
         },
         {
@@ -3718,8 +3718,8 @@ export const commandCatalogSnapshot = {
           "path": [
             "resumen"
           ],
-          "description": "Resume hasta 300 mensajes del canal; envía el texto a Google Cloud.",
-          "descriptionEn": "Summarize up to 300 channel messages; sends text to Google Cloud.",
+          "description": "Resume hasta 300 mensajes de un canal visible para todos con Google AI Studio.",
+          "descriptionEn": "Summarize up to 300 channel messages; sends text to Google AI Studio.",
           "parameters": [
             {
               "name": "canal",
@@ -3746,7 +3746,7 @@ export const commandCatalogSnapshot = {
           "path": [
             "ticket"
           ],
-          "description": "Staff: clasifica un ticket y sugiere respuesta y resumen de resolución.",
+          "description": "Staff: analiza un extracto anonimizado de un ticket.",
           "descriptionEn": "Staff: classify a ticket and suggest a reply and resolution summary.",
           "parameters": [
             {
@@ -3757,6 +3757,16 @@ export const commandCatalogSnapshot = {
               "required": true,
               "autocomplete": false,
               "choices": []
+            },
+            {
+              "name": "texto",
+              "description": "Extracto sin datos personales, confidenciales o sensibles",
+              "descriptionEn": "Anonymized excerpt without personal, confidential or sensitive data",
+              "type": 3,
+              "required": true,
+              "autocomplete": false,
+              "choices": [],
+              "maxLength": 3000
             }
           ]
         },
@@ -3879,7 +3889,7 @@ export const commandCatalogSnapshot = {
           "path": [
             "moderar"
           ],
-          "description": "Staff: revisa un mensaje con contexto y envía la sugerencia al canal privado.",
+          "description": "Staff: revisa un mensaje público y envía la sugerencia al canal privado.",
           "descriptionEn": "Staff: review a message in context and notify the private staff channel.",
           "parameters": [
             {
@@ -3936,13 +3946,13 @@ export const commandCatalogSnapshot = {
           "path": [
             "transcribir"
           ],
-          "description": "Envía voluntariamente tu audio a Google Cloud para transcribirlo y resumirlo.",
-          "descriptionEn": "Voluntarily send your audio to Google Cloud for transcription and a summary.",
+          "description": "Transcribe audio público o anonimizado con Google AI Studio.",
+          "descriptionEn": "Voluntarily send your audio to Google AI Studio for transcription and a summary.",
           "parameters": [
             {
               "name": "audio",
-              "description": "Audio adjunto de hasta 1 MB; se procesa en Google Cloud",
-              "descriptionEn": "Audio attachment up to 1 MB; processed in Google Cloud",
+              "description": "Audio adjunto de hasta 1 MB, sin información privada o personal",
+              "descriptionEn": "Audio attachment up to 1 MB; processed in Google AI Studio",
               "type": 11,
               "required": true,
               "autocomplete": false,
