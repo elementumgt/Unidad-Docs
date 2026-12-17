@@ -1,6 +1,6 @@
 // Generated from bot-unidad command builders. Run npm run docs:sync to update.
 export const commandCatalogSnapshot = {
-  "sourceCommit": "8aee960afe44a6a4edea41870ce56a625fc71dfd",
+  "sourceCommit": "f5edf0cb93e3430bad881da61eae0ec5dac83bc6",
   "referenceCommit": "125b0311bdd0ba7e95a12804e31f6ba626e6f407",
   "categories": [
     {
