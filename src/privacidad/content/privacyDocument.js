@@ -8,7 +8,7 @@ export const privacyDocument = Object.freeze({
     "Esta política explica qué información procesa Unidad, para qué se utiliza y cómo puedes ejercer control sobre ella.",
     "This policy explains what information Unidad processes, why it is used, and how you can exercise control over it.",
   ),
-  updated: bilingual("13 de diciembre de 2026", "December 13, 2026"),
+  updated: bilingual("16 de diciembre de 2026", "December 16, 2026"),
   sections: [
     {
       id: "alcance",
@@ -154,8 +154,7 @@ export const privacyDocument = Object.freeze({
             "Proveedores musicales como YouTube, Spotify, SoundCloud y Apple Music, y el servicio Lavalink, para resolver búsquedas y reproducir contenido.",
             "Twitch, cuando un servidor configura avisos de creadores.",
             "El servidor de Minecraft que configure cada comunidad, que recibe los nombres de jugador para su whitelist y los mensajes escritos en el canal de chat enlazado.",
-            "Google Cloud (modelo Gemini), proveedor de IA configurado por el operador: recibe lo escrito en el canal de chatbot cuando un administrador lo habilita y el contenido de cada solicitud /ia descrito en la sección 2. Unidad no registra el texto de esas solicitudes en sus logs.",
-            "Gemini API de Google (nivel gratuito de AI Studio): recibe el texto de las publicaciones automáticas públicas (noticias, Bluesky y estrenos) que se traducen al español. En ese nivel Google puede usar ese texto para mejorar sus productos; no se le envían mensajes de miembros ni datos personales.",
+            "Gemini API de Google (nivel gratuito de AI Studio), proveedor de IA configurado por el operador: recibe lo escrito en el canal de chatbot cuando un administrador lo habilita, el contenido de cada solicitud /ia descrito en la sección 2 (incluidos los mensajes que se piden resumir o revisar y los audios adjuntos a /ia transcribir) y el texto de las publicaciones automáticas públicas que se traducen al español. En ese nivel Google puede usar el contenido enviado para mejorar sus productos, por lo que no conviene incluir datos personales o sensibles en lo que se envía al chatbot o a /ia. Unidad no registra el texto de esas solicitudes en sus logs.",
             "Las fuentes de las publicaciones automáticas: los sitios cuyos feeds RSS configure cada servidor, la API pública de Bluesky y AniList (horarios de emisión), con enlaces a Crunchyroll. Unidad solo lee de ellas contenido público; no les envía datos de miembros.",
             "Proveedores de consultas solicitadas: GIPHY, Open Trivia DB, servicios de dilemas, discord.js, GitHub, npm, Apple iTunes, CoinGecko, disease.sh, MyMemory, Open-Meteo, Anagramica e is.gd, según el comando utilizado.",
             "top.gg, que recibe tu identificador de usuario de Discord para comprobar si votaste por el bot; api.mcsrvstat.us, que recibe la dirección del servidor de Minecraft consultada; quickchart.io, que recibe el texto con el que se genera un código QR; y minotar.net, que recibe el nombre de jugador de Minecraft para mostrar su avatar.",
@@ -168,8 +167,7 @@ export const privacyDocument = Object.freeze({
             "Music providers such as YouTube, Spotify, SoundCloud, and Apple Music, plus Lavalink, to resolve searches and play content.",
             "Twitch, when a server configures creator notifications.",
             "The Minecraft server each community configures, which receives player names for its whitelist and the messages written in the linked chat channel.",
-            "Google Cloud (Gemini model), the AI provider configured by the operator: it receives what is written in the chatbot channel when an administrator enables it and the content of each /ia request described in section 2. Unidad does not record the text of those requests in its logs.",
-            "Google's Gemini API (AI Studio free tier): it receives the text of public automatic posts (news, Bluesky and anime releases) translated into Spanish. On that tier Google may use that text to improve its products; no member messages or personal data are sent to it.",
+            "Google's Gemini API (AI Studio free tier), the AI provider configured by the operator: it receives what is written in the chatbot channel when an administrator enables it, the content of each /ia request described in section 2 (including the messages requested for a summary or review and audio attached to /ia transcribir), and the text of public automatic posts translated into Spanish. On that tier Google may use the content sent to improve its products, so personal or sensitive data should not be included in what is sent to the chatbot or /ia. Unidad does not record the text of those requests in its logs.",
             "The sources of automatic posts: the sites whose RSS feeds each server configures, Bluesky’s public API, and AniList (airing schedules), with links to Crunchyroll. Unidad only reads public content from them; it sends them no member data.",
             "Providers for requested queries: GIPHY, Open Trivia DB, dilemma services, discord.js, GitHub, npm, Apple iTunes, CoinGecko, disease.sh, MyMemory, Open-Meteo, Anagramica, and is.gd, depending on the command used.",
             "top.gg, which receives your Discord user ID to check whether you voted for the bot; api.mcsrvstat.us, which receives the Minecraft server address being queried; quickchart.io, which receives the text used to generate a QR code; and minotar.net, which receives the Minecraft player name to display its avatar.",
